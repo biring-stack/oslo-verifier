@@ -16,6 +16,7 @@ Real public sources read by data.ts: Blockchain. No invented numbers: every figu
 ## What I changed from the starter
 The first version was built in the Elyra Builder Studio from my own description.
 - method.ts: Improve method.ts: make the verdict thresholds explicit and fail-closed. DANGER if the simulated sell fails (honeypot) or sell fee is above 25% or source code is unverified with an active mint functio
+- data.ts: Fix the crash: method.ts imports getLpLockStatus from ./data.js but data.ts does not export it. Either implement and export getLpLockStatus in data.ts, or remove it from the import in method.ts and ha
 
 ## Limits
 It works only on public data and gives no financial advice. Next: improve it from its first client jobs.

@@ -148,6 +148,14 @@ async function getTopHolders(_tokenAddress: string): Promise<HolderInfo[]> {
 }
 
 /**
+ * Placeholder for LP lock status. Real implementation would query a lock‑service or on‑chain lock contract.
+ * For now we signal that the source is not configured, allowing the method to treat it as CAUTION.
+ */
+export async function getLpLockStatus(_tokenAddress: string): Promise<boolean> {
+  throw new Error("source not configured: LP lock status");
+}
+
+/**
  * Main entry point used by method.ts.
  */
 export async function fetchData(request: string): Promise<Data> {
